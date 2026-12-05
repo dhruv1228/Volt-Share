@@ -7,7 +7,7 @@ function Brand({ footer = false }) {
   return (
     <a
       href="#home"
-      aria-label="EVChargeShare home"
+      aria-label="Volt Share home"
       className={`flex items-center gap-2 text-2xl font-bold tracking-tight text-gray-900 ${
         footer ? "text-xl" : ""
       }`}
@@ -16,7 +16,7 @@ function Brand({ footer = false }) {
         ϟ
       </span>
       <span>
-        EVCharge<span className="text-green-600">Share</span>
+        Volt<span className="text-green-600"> Share</span>
       </span>
     </a>
   );
@@ -28,8 +28,9 @@ function Header({ activeLink, setActiveLink, onProfileClick }) {
   const links = [
     ["Home", "#home"],
     ["Find Chargers", "#find"],
-    ["Publish Charger", "#publish"],
+    ["Publish Charger", "/publish-charger"],
     ["My Activity", "#activity"],
+    ["Login", "/login"],
   ];
 
   const handleNavClick = (label) => {
@@ -178,7 +179,7 @@ function Hero({ onMessage }) {
 
         <div className="mt-6 flex flex-wrap gap-4">
           <a
-            href="#publish"
+            href="/publish-charger"
             className="inline-flex min-h-12 items-center justify-center gap-2 rounded-xl bg-green-600 px-6 font-semibold text-white shadow-sm transition hover:bg-green-700"
           >
             <span>ϟ</span>
