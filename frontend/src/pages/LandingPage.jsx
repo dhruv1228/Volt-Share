@@ -198,10 +198,8 @@ function Hero({ onMessage }) {
       <div className="relative mt-12 flex min-h-[300px] items-center justify-center lg:mt-0 lg:min-h-[500px]">
         <div className="absolute h-72 w-72 rounded-full bg-green-200/40 blur-3xl sm:h-96 sm:w-96" />
 
-        <img
-          src="/assets/ev-hero-scene.webp"
-          alt="White electric car charging at a public charging station in a green city"
-          className="relative z-10 h-full max-h-[520px] w-full rounded-3xl object-contain"
+        <img src="/public/ev-hero-scene.webp" alt="White electric car charging at a public charging station in a green city"
+        className="relative z-10 h-full max-h-[520px] w-full rounded-3xl object-contain"
         />
       </div>
     </section>
