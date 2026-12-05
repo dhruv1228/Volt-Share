@@ -1,6 +1,8 @@
 import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom';
 
 import PublishCharger from './pages/publishCharger.jsx';
+import Login from './pages/Login.jsx';
+import Landing from './pages/LandingPage.jsx';
 
 function App() {
   return (
@@ -8,7 +10,12 @@ function App() {
       <Routes>
         <Route
           path="/"
-          element={<Navigate to="/publish-charger" replace />}
+          element={<Landing />}
+        />
+        
+        <Route
+          path="/login"
+          element={<Login />}
         />
 
         <Route
